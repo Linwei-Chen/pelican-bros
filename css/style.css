@@ -1,0 +1,31 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  background: #1a1a2e;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+#wrap { text-align: center; }
+#game {
+  width: 768px;
+  height: 720px;
+  max-width: 96vw;
+  max-height: 80vh;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  border: 4px solid #333;
+  border-radius: 6px;
+  background: #000;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.6);
+}
+#help {
+  margin-top: 12px;
+  color: #9aa;
+  font-size: 12px;
+  line-height: 1.8;
+  max-width: 768px;
+}
+#help b { color: #f8d878; }
+#help code { color: #7fd; background: #0008; padding: 1px 4px; border-radius: 3px; }
